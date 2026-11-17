@@ -1,0 +1,378 @@
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Users\belaz\Documents\modding\tf2_arena_map\first_version.vmf
+Patching WVT material: maps/first_version/brick/blendcobbletocobblesnow001_wvt_patch
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\belaz\Documents\modding\tf2_arena_map\first_version.prt...Building visibility clusters...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_tf2_04 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_tf2_04 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_tf2_04 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_tf2_04 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (15576 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 38 texinfos to 27
+Reduced 6 texdatas to 5 (192 bytes to 159)
+Writing C:\Users\belaz\Documents\modding\tf2_arena_map\first_version.bsp
+MSG_FILEWRITE - Filesystem was asked to write to 'C:\Users\belaz\Documents\modding\tf2_arena_map\first_version.bsp', but we don't own that location. Allowing.
+Wrote ZIP buffer, estimated size 589, actual size 509
+1 second elapsed
+
+
+
+16 threads
+reading c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp
+reading c:\users\belaz\documents\modding\tf2_arena_map\first_version.prt
+ 195 portalclusters
+ 515 numportals
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Optimized: 60 visible clusters (0.20%)
+Total clusters visible: 29757
+Average clusters visible: 152
+Building PAS...
+Average clusters audible: 195
+visdatasize:11378  compressed from 12480
+writing c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp
+MSG_FILEWRITE - Filesystem was asked to write to 'c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp', but we don't own that location. Allowing.
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[56 texlights parsed from 'lights.rad']
+
+Loading c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp
+1719 faces
+1331321 square feet [191710240.00 square inches]
+0 Displacements
+0 Square Feet [0.00 Square Inches]
+1719 patches before subdivision
+119609 patches after subdivision
+0 direct lights
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10transfers 51960617, max 1429
+transfer lists: 396.4 megs
+0...1...2...3...4...5...6...7...8...9...10	Bounce #1 added RGB(0, 0, 0)
+Build Patch/Sample Hash Table(s).....Done<0.0396 sec>
+0...1...2...3...4...5...6...7...8...9...10FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+0...1...2...3...4...5...6...7...8...9...10Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   4/1024          192/49152    ( 0.4%) 
+brushes                 41/32768         492/393216   ( 0.1%) 
+brushsides             250/655360       2000/5242880  ( 0.0%) 
+planes                 196/65536        3920/1310720  ( 0.3%) 
+vertexes              1943/65536       23316/786432   ( 3.0%) 
+nodes                  491/65536       15712/2097152  ( 0.7%) 
+texinfos                27/32768        1944/2359296  ( 0.1%) 
+texdata                  5/2048          160/65536    ( 0.2%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                 1719/65536       96264/3670016  ( 2.6%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              153/65536        8568/3670016  ( 0.2%) 
+leaves                 496/65536       15872/2097152  ( 0.8%) 
+leaffaces             1939/65536        3878/131072   ( 3.0%) 
+leafbrushes            258/65536         516/131072   ( 0.4%) 
+areas                    2/256            16/2048     ( 0.8%) 
+surfedges             7856/512000      31424/2048000  ( 1.5%) 
+edges                 4028/256000      16112/1024000  ( 1.6%) 
+LDR worldlights          0/8192            0/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             42/32768         420/327680   ( 0.1%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           525/65536        1050/131072   ( 0.8%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]    11807836/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       11378/16777216 ( 0.1%) 
+entdata               [variable]        4778/393216   ( 1.2%) 
+LDR ambient table      496/65536        1984/262144   ( 0.8%) 
+HDR ambient table      496/65536        1984/262144   ( 0.8%) 
+LDR leaf ambient       213/65536        5964/1835008  ( 0.3%) 
+HDR leaf ambient       496/65536       13888/1835008  ( 0.8%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]           1/12       ( 8.3%) 
+static props          [variable]           1/12       ( 8.3%) 
+pakfile               [variable]         509/0        ( 0.0%) 
+physics               [variable]       15576/4194304  ( 0.4%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 3806
+Writing c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp
+3 seconds elapsed
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Users\belaz\Documents\modding\tf2_arena_map\first_version.vmf
+Patching WVT material: maps/first_version/brick/blendcobbletocobblesnow001_wvt_patch
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\belaz\Documents\modding\tf2_arena_map\first_version.prt...Building visibility clusters...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_tf2_04 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_tf2_04 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_tf2_04 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_tf2_04 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (15576 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 38 texinfos to 27
+Reduced 6 texdatas to 5 (192 bytes to 159)
+Writing C:\Users\belaz\Documents\modding\tf2_arena_map\first_version.bsp
+MSG_FILEWRITE - Filesystem was asked to write to 'C:\Users\belaz\Documents\modding\tf2_arena_map\first_version.bsp', but we don't own that location. Allowing.
+Wrote ZIP buffer, estimated size 589, actual size 509
+1 second elapsed
+
+
+
+16 threads
+reading c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp
+reading c:\users\belaz\documents\modding\tf2_arena_map\first_version.prt
+ 195 portalclusters
+ 515 numportals
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Optimized: 60 visible clusters (0.20%)
+Total clusters visible: 29757
+Average clusters visible: 152
+Building PAS...
+Average clusters audible: 195
+visdatasize:11378  compressed from 12480
+writing c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp
+MSG_FILEWRITE - Filesystem was asked to write to 'c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp', but we don't own that location. Allowing.
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[56 texlights parsed from 'lights.rad']
+
+Loading c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp
+1719 faces
+1331321 square feet [191710240.00 square inches]
+0 Displacements
+0 Square Feet [0.00 Square Inches]
+1719 patches before subdivision
+119609 patches after subdivision
+0 direct lights
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10transfers 51960617, max 1429
+transfer lists: 396.4 megs
+0...1...2...3...4...5...6...7...8...9...10	Bounce #1 added RGB(0, 0, 0)
+Build Patch/Sample Hash Table(s).....Done<0.0381 sec>
+0...1...2...3...4...5...6...7...8...9...10FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+0...1...2...3...4...5...6...7...8...9...10Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   4/1024          192/49152    ( 0.4%) 
+brushes                 41/32768         492/393216   ( 0.1%) 
+brushsides             250/655360       2000/5242880  ( 0.0%) 
+planes                 196/65536        3920/1310720  ( 0.3%) 
+vertexes              1943/65536       23316/786432   ( 3.0%) 
+nodes                  491/65536       15712/2097152  ( 0.7%) 
+texinfos                27/32768        1944/2359296  ( 0.1%) 
+texdata                  5/2048          160/65536    ( 0.2%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                 1719/65536       96264/3670016  ( 2.6%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              153/65536        8568/3670016  ( 0.2%) 
+leaves                 496/65536       15872/2097152  ( 0.8%) 
+leaffaces             1939/65536        3878/131072   ( 3.0%) 
+leafbrushes            258/65536         516/131072   ( 0.4%) 
+areas                    2/256            16/2048     ( 0.8%) 
+surfedges             7856/512000      31424/2048000  ( 1.5%) 
+edges                 4028/256000      16112/1024000  ( 1.6%) 
+LDR worldlights          0/8192            0/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             42/32768         420/327680   ( 0.1%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           525/65536        1050/131072   ( 0.8%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]    11807836/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       11378/16777216 ( 0.1%) 
+entdata               [variable]        4778/393216   ( 1.2%) 
+LDR ambient table      496/65536        1984/262144   ( 0.8%) 
+HDR ambient table      496/65536        1984/262144   ( 0.8%) 
+LDR leaf ambient       213/65536        5964/1835008  ( 0.3%) 
+HDR leaf ambient       496/65536       13888/1835008  ( 0.8%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]           1/12       ( 8.3%) 
+static props          [variable]           1/12       ( 8.3%) 
+pakfile               [variable]         509/0        ( 0.0%) 
+physics               [variable]       15576/4194304  ( 0.4%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 3806
+Writing c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp
+3 seconds elapsed
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Users\belaz\Documents\modding\tf2_arena_map\first_version.vmf
+Patching WVT material: maps/first_version/brick/blendcobbletocobblesnow001_wvt_patch
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\belaz\Documents\modding\tf2_arena_map\first_version.prt...Building visibility clusters...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_tf2_04 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_tf2_04 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_tf2_04 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_tf2_04 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (14464 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 26 texinfos to 21
+Reduced 5 texdatas to 4 (179 bytes to 146)
+Writing C:\Users\belaz\Documents\modding\tf2_arena_map\first_version.bsp
+MSG_FILEWRITE - Filesystem was asked to write to 'C:\Users\belaz\Documents\modding\tf2_arena_map\first_version.bsp', but we don't own that location. Allowing.
+Wrote ZIP buffer, estimated size 589, actual size 509
+1 second elapsed
+
+
+
+16 threads
+reading c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp
+reading c:\users\belaz\documents\modding\tf2_arena_map\first_version.prt
+ 195 portalclusters
+ 511 numportals
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Optimized: 69 visible clusters (0.23%)
+Total clusters visible: 29886
+Average clusters visible: 153
+Building PAS...
+Average clusters audible: 195
+visdatasize:11378  compressed from 12480
+writing c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp
+MSG_FILEWRITE - Filesystem was asked to write to 'c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp', but we don't own that location. Allowing.
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[56 texlights parsed from 'lights.rad']
+
+Loading c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp
+1707 faces
+1328362 square feet [191284256.00 square inches]
+0 Displacements
+0 Square Feet [0.00 Square Inches]
+1707 patches before subdivision
+119269 patches after subdivision
+0 direct lights
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10transfers 51931474, max 1429
+transfer lists: 396.2 megs
+0...1...2...3...4...5...6...7...8...9...10	Bounce #1 added RGB(0, 0, 0)
+Build Patch/Sample Hash Table(s).....Done<0.0395 sec>
+0...1...2...3...4...5...6...7...8...9...10FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+0...1...2...3...4...5...6...7...8...9...10Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   2/1024           96/49152    ( 0.2%) 
+brushes                 39/32768         468/393216   ( 0.1%) 
+brushsides             238/655360       1904/5242880  ( 0.0%) 
+planes                 178/65536        3560/1310720  ( 0.3%) 
+vertexes              1927/65536       23124/786432   ( 2.9%) 
+nodes                  479/65536       15328/2097152  ( 0.7%) 
+texinfos                21/32768        1512/2359296  ( 0.1%) 
+texdata                  4/2048          128/65536    ( 0.2%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                 1707/65536       95592/3670016  ( 2.6%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              141/65536        7896/3670016  ( 0.2%) 
+leaves                 482/65536       15424/2097152  ( 0.7%) 
+leaffaces             1948/65536        3896/131072   ( 3.0%) 
+leafbrushes            256/65536         512/131072   ( 0.4%) 
+areas                    2/256            16/2048     ( 0.8%) 
+surfedges             7760/512000      31040/2048000  ( 1.5%) 
+edges                 3980/256000      15920/1024000  ( 1.6%) 
+LDR worldlights          0/8192            0/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             42/32768         420/327680   ( 0.1%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           525/65536        1050/131072   ( 0.8%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]    11799740/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       11378/16777216 ( 0.1%) 
+entdata               [variable]        3869/393216   ( 1.0%) 
+LDR ambient table      482/65536        1928/262144   ( 0.7%) 
+HDR ambient table      482/65536        1928/262144   ( 0.7%) 
+LDR leaf ambient       201/65536        5628/1835008  ( 0.3%) 
+HDR leaf ambient       482/65536       13496/1835008  ( 0.7%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]           1/12       ( 8.3%) 
+static props          [variable]           1/12       ( 8.3%) 
+pakfile               [variable]         509/0        ( 0.0%) 
+physics               [variable]       14464/4194304  ( 0.3%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 3782
+Writing c:\users\belaz\documents\modding\tf2_arena_map\first_version.bsp
+3 seconds elapsed
